@@ -38461,6 +38461,41 @@
 			"type": "",
 			"synonyms": []
 		},
+		"fair": {
+			"spelling": "fair",
+			"cognates": [],
+			"redirect": "",
+			"full_definition_in_html": "",
+			"definitions": [
+				{
+					"meaning": "хьакъым",
+					"examples": []
+				},
+				{
+					"meaning": "зэнкӀагъэм тетыр",
+					"examples": []
+				},
+				{
+					"meaning": "хъулъфыгъацӀэ",
+					"examples": []
+				},
+				{
+					"meaning": "зафэ, хьыкум заф",
+					"examples": [
+						"лӀы зафэ гор"
+					]
+				},
+				{
+					"meaning": "тефэрэм фэд",
+					"examples": [
+						"тефэрэм фэдэр ыуас"
+					]
+				}
+			],
+			"derivation": "",
+			"type": "",
+			"synonyms": []
+		},
 		"fairy tale": {
 			"spelling": "fairy tale",
 			"cognates": [],
